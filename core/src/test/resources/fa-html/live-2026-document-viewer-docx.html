@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>DOCX Viewer</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+        <style>
+            html, body {
+                min-width: initial;
+            }
+            body {
+                padding: 10px;
+            }
+            .light-mode {
+                background: white;
+                color: black;
+            }
+            .dark-mode {
+                background: #222;
+                color: white;
+            }
+        </style>
+    </head>
+    <body class="dark-mode">
+        <div id="c-submissionContent"></div>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js" integrity="sha512-YlctBG9PGZIhh9keoqI3eZkQM9T8QUbiBi7qNYAO/TUEo8jqWX5pLp5+x1cKRQDRzJ/lyGyJ9WUVNIRduxIIFw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        <script src="/themes/beta/js/compiled/mammoth.browser.1.10.0.min.js?u=2026011005"></script>
+
+        <script type="text/javascript">
+            fetch('//d.furaffinity.net/art/char89/stories/1364341963.char89_char89_confessional__5.docx?v=1488278723').then((res) => {
+                //
+                return res.arrayBuffer();
+            }).then((buffer) => {
+                //
+                mammoth.convertToHtml({
+                    arrayBuffer: buffer
+                }).then((result) => {
+                    //
+                    document.querySelector('#c-submissionContent').innerHTML = DOMPurify.sanitize(result.value);
+
+                    //
+                    if (result.messages.length > 0) {
+                        //
+                        console.info(result.messages);
+                    }
+                }).catch((err) => {
+                    //
+                    console.error(err);
+                });
+            }).catch((err) => {
+                //
+                console.error(err);
+            });
+        </script>
+    </body>
+</html>

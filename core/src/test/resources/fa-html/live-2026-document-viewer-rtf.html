@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>RTF Viewer</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+        
+        <style>
+            html, body {
+                min-width: initial;
+            }
+            body {
+                background: #e7e7e7;
+                padding: 10px;
+            }
+            #c-submissionContent {
+                white-space: pre-wrap;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="c-submissionContent"></div>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js" integrity="sha512-YlctBG9PGZIhh9keoqI3eZkQM9T8QUbiBi7qNYAO/TUEo8jqWX5pLp5+x1cKRQDRzJ/lyGyJ9WUVNIRduxIIFw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+        <script src="/themes/beta/js/compiled/WMFJS.bundle.3.0.9.min.js"></script>
+        <script src="/themes/beta/js/compiled/EMFJS.bundle.3.0.9.min.js"></script>
+        <script src="/themes/beta/js/compiled/RTFJS.bundle.3.0.9.min.js"></script>
+
+        <script type="text/javascript">
+            (() => {
+                //
+                RTFJS.loggingEnabled(false);
+                WMFJS.loggingEnabled(false);
+                EMFJS.loggingEnabled(false);
+
+                fetch('//d.furaffinity.net/art/wildeandprokofiev/stories/1366667487.wildeandprokofiev_becoming-furry.rtf?v=1488278723').then((res) => {
+                    //
+                    return res.arrayBuffer();
+                }).then((buffer) => {
+                    //
+                    // Sanitize and display!
+                    (new RTFJS.Document(new Uint8Array(buffer))).render().then((htmlElements) => {
+                        //
+                        const div = document.createElement("div");
+                        div.append(...htmlElements);
+
+                        document.querySelector('#c-submissionContent').innerHTML = DOMPurify.sanitize(div.innerHTML);
+                    }, {
+                        onHyperlink: (create, hyperlink) => {
+                            const a_elem = create();
+
+                            if (hyperlink.url().substr(0, 26) != 'http://www.furaffinity.net') {
+                                // If this is not a FA link, then confirm with them that they want to go off-site.
+                                a_elem.addEventListener('click', (event) => {
+                                    //
+                                    if (!confirm(`You've clicked on an external link that will take you off-site (${url}).\nDo you wish to continue?`)) {
+                                        event.preventDefault();
+                                    }
+                                });
+                            }
+
+                            return {
+                                content: a_elem,
+                                element: a_elem
+                            };
+                        },
+                    }).catch((err) => {
+                        //
+                        console.error(err);
+                    });
+                }).catch((err) => {
+                    //
+                    console.error(err);
+                });
+            })();
+
+        </script>
+    </body>
+</html>

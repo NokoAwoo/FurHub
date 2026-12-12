@@ -1,0 +1,101 @@
+{
+ "id": 1745839,
+ "created_at": "2018-12-24T20:42:39.947-05:00",
+ "updated_at": "2026-12-06T12:03:53.191-05:00",
+ "change_seq": 66003070,
+ "files": {
+  "meta": {
+   "md5": "1216d1574f6e556e35c5cb018258ac74",
+   "ext": "png",
+   "size": 56244,
+   "duration": null,
+   "has_sample": false
+  },
+  "original": {
+   "width": 400,
+   "height": 400,
+   "url": "https://static1.e621.net/data/12/16/1216d1574f6e556e35c5cb018258ac74.png"
+  },
+  "preview": {
+   "width": 256,
+   "height": 256,
+   "jpg": "https://static1.e621.net/data/preview/12/16/1216d1574f6e556e35c5cb018258ac74.jpg",
+   "webp": "https://static1.e621.net/data/preview/12/16/1216d1574f6e556e35c5cb018258ac74.webp"
+  },
+  "sample": {
+   "width": 400,
+   "height": 400,
+   "jpg": "https://static1.e621.net/data/12/16/1216d1574f6e556e35c5cb018258ac74.png",
+   "webp": "https://static1.e621.net/data/12/16/1216d1574f6e556e35c5cb018258ac74.png"
+  }
+ },
+ "uploader_id": 371061,
+ "uploader_name": "DahurgTheDragon",
+ "approver_id": 38571,
+ "stats": {
+  "score": {
+   "up": 169,
+   "down": -2,
+   "total": 167
+  },
+  "fav_count": 250,
+  "is_favorited": false,
+  "vote": 0,
+  "comment_count": 2,
+  "hotness": 3580.236975608944
+ },
+ "flags": {
+  "pending": false,
+  "flagged": false,
+  "note_locked": false,
+  "status_locked": false,
+  "rating_locked": false,
+  "deleted": false
+ },
+ "has": {
+  "parent": false,
+  "children": false,
+  "active_children": false,
+  "notes": false,
+  "sample": false
+ },
+ "relationships": {
+  "parent_id": null,
+  "children": []
+ },
+ "pools": [],
+ "rating": "s",
+ "locked_tags": [],
+ "sources": [],
+ "description": "cool.\n\nNon-transparent version of this post.",
+ "tags": [
+  "1:1",
+  "2018",
+  "ambiguous_gender",
+  "dahurgthedragon",
+  "digital_media_(artwork)",
+  "english_text",
+  "eyewear",
+  "finger_gun",
+  "gesture",
+  "glasses",
+  "godzilla",
+  "godzilla_(series)",
+  "grey_background",
+  "hand_gesture",
+  "icon",
+  "kaiju",
+  "looking_at_another",
+  "low_res",
+  "monsterverse",
+  "reaction_image",
+  "scalie",
+  "simple_background",
+  "solo",
+  "spikes",
+  "sunglasses",
+  "text",
+  "toho",
+  "yellow_eyes"
+ ]
+}

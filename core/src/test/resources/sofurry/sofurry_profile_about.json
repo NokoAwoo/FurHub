@@ -1,0 +1,57 @@
+{
+ "user": {
+  "id": "ZeqYNvPe",
+  "handle": "requiemlylium",
+  "username": "RequiemLylium",
+  "pronouns": null,
+  "headline": null,
+  "about": "Just another artist<br />\nI do commissions. Message me.<br /><br />I draw anthros, elves, dragons, humanoids and sometimes mythical creatures.<br /><br />I no longer RP<br />i am Married<br />I have a number of jobs <br />I am a fairly busy person, don\u2019t expect quick replies<br /><br />Wanna just chat? Sure! I'm friendly enough... And my bite isn't that bad.<br /><br /><br /><br /><br /><br />",
+  "location": "USA",
+  "websiteUrl": null,
+  "websiteTitle": null,
+  "donationLink": null,
+  "commissionsOpen": false,
+  "verified": false,
+  "isStaff": false,
+  "hasPremium": false,
+  "donationLevel": null,
+  "avatarUrl": "https://cdn.sofurryfiles.com/users/avatars/large/d8/26/d8265610-f58f-4e96-9915-461421cdae13",
+  "headerUrl": "https://sofurry.com/img/headers//neo.png",
+  "hasCustomHeader": false,
+  "headerArtist": {
+   "handle": "Neotheta",
+   "link": "https://sofurry.com/u/neotheta"
+  },
+  "createdAt": "2014-07-01T02:31:18+00:00",
+  "followerCount": 108,
+  "followingCount": 10,
+  "submissionCount": 121,
+  "totalViews": 37038852,
+  "totalLikes": 251,
+  "typeStats": [
+   {
+    "type": "artwork",
+    "count": 121
+   }
+  ],
+  "socials": [
+   {
+    "id": 119047,
+    "provider": "Furaffinity",
+    "ref": "LeniuXenobia",
+    "url": "https://www.furaffinity.net/user/LeniuXenobia"
+   }
+  ],
+  "likesPublic": true,
+  "noAiDataset": true,
+  "showCommissionsTab": false,
+  "publicCollectionCount": 1,
+  "isFollowing": false,
+  "isFollowedBy": false,
+  "isBlocked": false,
+  "isOwnProfile": false,
+  "mutualFollowers": [],
+  "canFollow": null,
+  "spotlight": null
+ }
+}

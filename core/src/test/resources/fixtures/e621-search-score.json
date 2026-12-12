@@ -1,0 +1,472 @@
+[
+ {
+  "id": 4341841,
+  "created_at": "2023-10-09T04:17:41.599-04:00",
+  "updated_at": "2026-12-07T17:54:54.079-05:00",
+  "change_seq": 83845634,
+  "files": {
+   "meta": {
+    "md5": "944a9af1baa4e8519e238e812747a0cd",
+    "ext": "jpg",
+    "size": 288485,
+    "duration": null,
+    "has_sample": true
+   },
+   "original": {
+    "width": 2048,
+    "height": 1942,
+    "url": "https://static1.e621.net/data/94/4a/944a9af1baa4e8519e238e812747a0cd.jpg"
+   },
+   "preview": {
+    "width": 270,
+    "height": 256,
+    "jpg": "https://static1.e621.net/data/preview/94/4a/944a9af1baa4e8519e238e812747a0cd.jpg",
+    "webp": "https://static1.e621.net/data/preview/94/4a/944a9af1baa4e8519e238e812747a0cd.webp"
+   },
+   "sample": {
+    "width": 896,
+    "height": 850,
+    "jpg": "https://static1.e621.net/data/sample/94/4a/944a9af1baa4e8519e238e812747a0cd.jpg",
+    "webp": "https://static1.e621.net/data/sample/94/4a/944a9af1baa4e8519e238e812747a0cd.webp"
+   }
+  },
+  "uploader_id": 521406,
+  "uploader_name": "bitez",
+  "approver_id": 752426,
+  "stats": {
+   "score": {
+    "up": 9262,
+    "down": -1387,
+    "total": 7875
+   },
+   "fav_count": 4088,
+   "is_favorited": false,
+   "vote": 0,
+   "comment_count": 450,
+   "hotness": 3931.7653746364085
+  },
+  "flags": {
+   "pending": false,
+   "flagged": false,
+   "note_locked": true,
+   "status_locked": false,
+   "rating_locked": true,
+   "deleted": false
+  },
+  "has": {
+   "parent": false,
+   "children": false,
+   "active_children": false,
+   "notes": false,
+   "sample": true
+  },
+  "relationships": {
+   "parent_id": null,
+   "children": []
+  },
+  "pools": [],
+  "rating": "s",
+  "locked_tags": [
+   "-pride_colors",
+   "-lgbt_pride"
+  ],
+  "sources": [
+   "https://x.com/GoldCanines/status/1661935228573589504",
+   "https://pbs.twimg.com/media/FxBhSCHXsAEUeXO?format=jpg&name=orig"
+  ],
+  "description": "❌ UNFREIDNLY reminder that zoophiles are NOT welcome near me or my audience ! I don’t want you anywhere near me ! ❌\n\n‼️ Reminder to look out for these “flags” during pride month !! \nDon’t accept any commission/request/trade from someone using these flags !",
+  "tags": [
+   "2023",
+   "anthro",
+   "blue_eyes",
+   "burning",
+   "burning_object",
+   "canid",
+   "canine",
+   "canis",
+   "digital_media_(artwork)",
+   "domestic_dog",
+   "english_description",
+   "english_text",
+   "eyelashes",
+   "featureless_crotch",
+   "female",
+   "fire",
+   "flag",
+   "flag_(object)",
+   "flag_burning",
+   "flag_desecration",
+   "floppy_ears",
+   "folded_ears",
+   "front_view",
+   "fur",
+   "goldcanines",
+   "handpaw",
+   "hate_art",
+   "hi_res",
+   "holding_flag",
+   "holding_object",
+   "lol_comments",
+   "looking_at_viewer",
+   "mammal",
+   "navel",
+   "nude",
+   "open_mouth",
+   "open_smile",
+   "paws",
+   "portrait",
+   "profanity",
+   "reaction_image",
+   "simple_background",
+   "smile",
+   "smile_lines",
+   "solo",
+   "text",
+   "three-quarter_portrait",
+   "zoophile_iconography"
+  ]
+ },
+ {
+  "id": 2976753,
+  "created_at": "2021-10-15T20:26:25.188-04:00",
+  "updated_at": "2026-12-08T04:39:47.425-05:00",
+  "change_seq": 82363823,
+  "files": {
+   "meta": {
+    "md5": "f3590a911a687c67c74fb4665a9635d3",
+    "ext": "webm",
+    "size": 216387,
+    "duration": 3.953,
+    "has_sample": true
+   },
+   "original": {
+    "width": 640,
+    "height": 640,
+    "url": "https://static1.e621.net/data/f3/59/f3590a911a687c67c74fb4665a9635d3.webm"
+   },
+   "preview": {
+    "width": 256,
+    "height": 256,
+    "jpg": "https://static1.e621.net/data/preview/f3/59/f3590a911a687c67c74fb4665a9635d3.jpg",
+    "webp": "https://static1.e621.net/data/preview/f3/59/f3590a911a687c67c74fb4665a9635d3.webp"
+   },
+   "sample": {
+    "width": 850,
+    "height": 850,
+    "jpg": "https://static1.e621.net/data/sample/f3/59/f3590a911a687c67c74fb4665a9635d3.jpg",
+    "webp": "https://static1.e621.net/data/sample/f3/59/f3590a911a687c67c74fb4665a9635d3.webp"
+   },
+   "video": {
+    "has": true,
+    "original": {
+     "fps": 30,
+     "codec": "vp9",
+     "size": 216387,
+     "width": 640,
+     "height": 640,
+     "url": "https://static1.e621.net/data/f3/59/f3590a911a687c67c74fb4665a9635d3.webm"
+    },
+    "variants": {
+     "mp4": {
+      "codec": "avc1.4D401E",
+      "fps": 30,
+      "size": 224107,
+      "width": 640,
+      "height": 640,
+      "url": "https://static1.e621.net/data/sample/f3/59/f3590a911a687c67c74fb4665a9635d3_alt.mp4"
+     }
+    },
+    "samples": {
+     "480p": {
+      "fps": 30,
+      "size": 161004,
+      "codec": "avc1.4D401E",
+      "width": 480,
+      "height": 480,
+      "url": "https://static1.e621.net/data/sample/f3/59/f3590a911a687c67c74fb4665a9635d3_480p.mp4"
+     }
+    }
+   }
+  },
+  "uploader_id": 363322,
+  "uploader_name": "MattTheDoormat",
+  "approver_id": 38571,
+  "stats": {
+   "score": {
+    "up": 6915,
+    "down": -294,
+    "total": 6621
+   },
+   "fav_count": 4922,
+   "is_favorited": false,
+   "vote": 0,
+   "comment_count": 147,
+   "hotness": 3787.0245930060755
+  },
+  "flags": {
+   "pending": false,
+   "flagged": false,
+   "note_locked": false,
+   "status_locked": false,
+   "rating_locked": true,
+   "deleted": false
+  },
+  "has": {
+   "parent": false,
+   "children": false,
+   "active_children": false,
+   "notes": false,
+   "sample": true
+  },
+  "relationships": {
+   "parent_id": null,
+   "children": []
+  },
+  "pools": [],
+  "rating": "s",
+  "locked_tags": [],
+  "sources": [
+   "https://x.com/ArtistNcs/status/1449079218919378951"
+  ],
+  "description": "A snack",
+  "tags": [
+   "1:1",
+   "2021",
+   "2d_animation",
+   "ambiguous_gender",
+   "ambiguous_prey",
+   "animated",
+   "anthro",
+   "anthro_prey",
+   "chewing",
+   "clothed",
+   "clothed/nude",
+   "clothing",
+   "cobra",
+   "countershading",
+   "death",
+   "duo",
+   "eating",
+   "extreme_size_difference",
+   "fangs",
+   "female_(lore)",
+   "grabbed",
+   "holding_character",
+   "human",
+   "human_on_anthro",
+   "human_pred",
+   "humor",
+   "interspecies",
+   "jeremy_harrington",
+   "jerma985",
+   "keeshee",
+   "lamarian",
+   "lol_comments",
+   "male",
+   "male/ambiguous",
+   "male_pred",
+   "mammal",
+   "meme",
+   "micro",
+   "micro_in_hand",
+   "misleading_thumbnail",
+   "multicolored_body",
+   "multicolored_scales",
+   "ncs",
+   "nude",
+   "open_mouth",
+   "oral_vore",
+   "orange_body",
+   "orange_scales",
+   "purple_body",
+   "purple_scales",
+   "real",
+   "real_world",
+   "reptile",
+   "scales",
+   "scalie",
+   "shitpost",
+   "short_playtime",
+   "signature",
+   "simple_background",
+   "simple_eyes",
+   "size_difference",
+   "snake",
+   "snake_hood",
+   "sound",
+   "sound_warning",
+   "teeth",
+   "toony",
+   "two_tone_body",
+   "two_tone_scales",
+   "video",
+   "vore",
+   "what",
+   "youtuber"
+  ]
+ },
+ {
+  "id": 4312488,
+  "created_at": "2023-09-25T01:28:59.929-04:00",
+  "updated_at": "2026-12-08T12:19:59.405-05:00",
+  "change_seq": 82418690,
+  "files": {
+   "meta": {
+    "md5": "b8b8a7ed1152a3757281d8b514cf7975",
+    "ext": "webm",
+    "size": 385023,
+    "duration": 7.282,
+    "has_sample": true
+   },
+   "original": {
+    "width": 1280,
+    "height": 720,
+    "url": "https://static1.e621.net/data/b8/b8/b8b8a7ed1152a3757281d8b514cf7975.webm"
+   },
+   "preview": {
+    "width": 455,
+    "height": 256,
+    "jpg": "https://static1.e621.net/data/preview/b8/b8/b8b8a7ed1152a3757281d8b514cf7975.jpg",
+    "webp": "https://static1.e621.net/data/preview/b8/b8/b8b8a7ed1152a3757281d8b514cf7975.webp"
+   },
+   "sample": {
+    "width": 1511,
+    "height": 850,
+    "jpg": "https://static1.e621.net/data/sample/b8/b8/b8b8a7ed1152a3757281d8b514cf7975.jpg",
+    "webp": "https://static1.e621.net/data/sample/b8/b8/b8b8a7ed1152a3757281d8b514cf7975.webp"
+   },
+   "video": {
+    "has": true,
+    "original": {
+     "fps": 60,
+     "codec": "vp9",
+     "size": 385023,
+     "width": 1280,
+     "height": 720,
+     "url": "https://static1.e621.net/data/b8/b8/b8b8a7ed1152a3757281d8b514cf7975.webm"
+    },
+    "variants": {
+     "mp4": {
+      "codec": "avc1.4D401E",
+      "fps": 60,
+      "size": 306258,
+      "width": 1280,
+      "height": 720,
+      "url": "https://static1.e621.net/data/sample/b8/b8/b8b8a7ed1152a3757281d8b514cf7975_alt.mp4"
+     }
+    },
+    "samples": {
+     "480p": {
+      "fps": 30,
+      "size": 238058,
+      "codec": "avc1.4D401E",
+      "width": 960,
+      "height": 540,
+      "url": "https://static1.e621.net/data/sample/b8/b8/b8b8a7ed1152a3757281d8b514cf7975_480p.mp4"
+     }
+    }
+   }
+  },
+  "uploader_id": 1300325,
+  "uploader_name": "Foxpile",
+  "approver_id": 65774,
+  "stats": {
+   "score": {
+    "up": 5937,
+    "down": -148,
+    "total": 5789
+   },
+   "fav_count": 7169,
+   "is_favorited": false,
+   "vote": 0,
+   "comment_count": 62,
+   "hotness": 3928.808297831532
+  },
+  "flags": {
+   "pending": false,
+   "flagged": false,
+   "note_locked": false,
+   "status_locked": false,
+   "rating_locked": false,
+   "deleted": false
+  },
+  "has": {
+   "parent": false,
+   "children": true,
+   "active_children": true,
+   "notes": false,
+   "sample": true
+  },
+  "relationships": {
+   "parent_id": null,
+   "children": [
+    4312837,
+    4408349
+   ]
+  },
+  "pools": [],
+  "rating": "s",
+  "locked_tags": [],
+  "sources": [
+   "https://video.twimg.com/ext_tw_video/1665931703779577857/pu/vid/1280x720/k1RqehDnYCs2rNGS.mp4?tag=12",
+   "https://x.com/PlanaArts/status/1665933292355330049"
+  ],
+  "description": "i know the meme died out but i wanted to animate it anyway (also sorry for not posting much)\n",
+  "tags": [
+   "16:9",
+   "2023",
+   "2d_animation",
+   "ambiguous_gender",
+   "animated",
+   "anthro",
+   "artist_name",
+   "asking_viewer",
+   "blinking",
+   "blush",
+   "boy_kisser_(meme)",
+   "cheek_tuft",
+   "domestic_cat",
+   "duo",
+   "english_text",
+   "eyes_closed",
+   "facial_tuft",
+   "felid",
+   "feline",
+   "felis",
+   "first_person_view",
+   "fur",
+   "grabbing_face",
+   "head_tuft",
+   "high_framerate",
+   "kiss_on_lips",
+   "kissing",
+   "kissing_pov",
+   "looking_at_viewer",
+   "male",
+   "male/ambiguous",
+   "male_anthro",
+   "mammal",
+   "meme",
+   "narrowed_eyes",
+   "open_mouth",
+   "planaarts",
+   "short_playtime",
+   "silly_cat_(mauzymice)",
+   "simple_background",
+   "smile",
+   "sound",
+   "surprised",
+   "symmetrical_motion",
+   "symmetry",
+   "symmetry_(reflectional)",
+   "talking_to_viewer",
+   "teasing",
+   "text",
+   "toony",
+   "tuft",
+   "video",
+   "white_background",
+   "widescreen"
+  ]
+ }
+]

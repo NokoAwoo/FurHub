@@ -1,0 +1,40 @@
+{
+ "tag": {
+  "id": 146,
+  "name": "wolf",
+  "description": "Scientific name *Canis lupus*",
+  "category": "species",
+  "aliases": [
+   "species-colon-wolf",
+   "wolves"
+  ],
+  "namespace": null,
+  "slug": "wolf",
+  "images": 46661,
+  "name_in_namespace": "wolf",
+  "dnp_entries": [],
+  "aliased_tag": null,
+  "implied_by_tags": [
+   "winged+wolf",
+   "coywolf",
+   "wolfdog",
+   "wolf+pony",
+   "gray+wolf",
+   "folf",
+   "folfsky",
+   "red+wolf",
+   "arctic+wolf",
+   "rocky+mountain+wolf",
+   "indian+wolf",
+   "eurasian+wolf",
+   "timber+wolf",
+   "mal0+(species)"
+  ],
+  "implied_tags": [
+   "canine",
+   "mammal"
+  ],
+  "short_description": null,
+  "spoiler_image_uri": null
+ }
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "id": 77,
+  "name": "wolf",
+  "post_count": 431960,
+  "category": 5,
+  "antecedent_name": null
+ },
+ {
+  "id": 358207,
+  "name": "wolf_(lol)",
+  "post_count": 1841,
+  "category": 4,
+  "antecedent_name": null
+ },
+ {
+  "id": 163,
+  "name": "tail",
+  "post_count": 2122122,
+  "category": 0,
+  "antecedent_name": "wolf_tail"
+ },
+ {
+  "id": 1068,
+  "name": "canine",
+  "post_count": 1705725,
+  "category": 5,
+  "antecedent_name": "wolfgirl"
+ },
+ {
+  "id": 2553,
+  "name": "hybrid",
+  "post_count": 226708,
+  "category": 5,
+  "antecedent_name": "wolf/tiger_hybrid"
+ },
+ {
+  "id": 62154,
+  "name": "canine_penis",
+  "post_count": 210068,
+  "category": 0,
+  "antecedent_name": "wolf_dick"
+ },
+ {
+  "id": 340534,
+  "name": "wolf_humanoid",
+  "post_count": 7604,
+  "category": 5,
+  "antecedent_name": null
+ },
+ {
+  "id": 18939,
+  "name": "wolf_o'donnell",
+  "post_count": 7326,
+  "category": 4,
+  "antecedent_name": null
+ },
+ {
+  "id": 597308,
+  "name": "wolfdog",
+  "post_count": 5570,
+  "category": 5,
+  "antecedent_name": null
+ },
+ {
+  "id": 953,
+  "name": "wolfblade",
+  "post_count": 1371,
+  "category": 1,
+  "antecedent_name": null
+ }
+]

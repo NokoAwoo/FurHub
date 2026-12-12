@@ -1,0 +1,38 @@
+[
+ {
+  "id": 9001,
+  "created_at": "2024-06-02 08:00:00",
+  "post_id": 8765432,
+  "creator": "furryfan",
+  "creator_id": 12345,
+  "body": "great fluff",
+  "score": 3,
+  "up": 3,
+  "down": 0,
+  "vote": 0
+ },
+ {
+  "id": 9002,
+  "created_at": "2024-06-02 09:30:00",
+  "post_id": 8765432,
+  "creator": "anon",
+  "creator_id": 0,
+  "body": "cute &amp; fluffy",
+  "score": 0,
+  "up": 0,
+  "down": 0,
+  "vote": 0
+ },
+ {
+  "id": 9003,
+  "created_at": "2024-06-01 20:15:00",
+  "post_id": 8765432,
+  "creator": "wolfdude",
+  "creator_id": 54321,
+  "body": "second",
+  "score": 1,
+  "up": 1,
+  "down": 0,
+  "vote": 0
+ }
+]

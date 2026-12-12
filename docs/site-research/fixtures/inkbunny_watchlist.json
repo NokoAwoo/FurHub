@@ -1,0 +1,14 @@
+{
+ "sid": "GUEST-SID-EXAMPLE",
+ "results_count": 2,
+ "watches": [
+  {
+   "user_id": "1093831",
+   "username": "ErisMorgan"
+  },
+  {
+   "user_id": "195749",
+   "username": "Fritti"
+  }
+ ]
+}

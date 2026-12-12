@@ -1,0 +1,201 @@
+{
+ "total": 21,
+ "tags": [
+  {
+   "id": 4779,
+   "name": "wyvern",
+   "description": "Wyvern has two legs, whereas a dragon has four.",
+   "category": "species",
+   "aliases": [],
+   "namespace": null,
+   "slug": "wyvern",
+   "images": 602,
+   "name_in_namespace": "wyvern",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [
+    "legiana",
+    "rathalos",
+    "rathian",
+    "nargacuga",
+    "tigrex"
+   ],
+   "implied_tags": [
+    "dragon",
+    "reptile",
+    "fictional+species"
+   ],
+   "short_description": "Legendary creature which (in its feral form) has wings and only two legs and no arms or front appendages.",
+   "spoiler_image_uri": null
+  },
+  {
+   "id": 4960,
+   "name": "wyrm",
+   "description": "",
+   "category": "species",
+   "aliases": [],
+   "namespace": null,
+   "slug": "wyrm",
+   "images": 27,
+   "name_in_namespace": "wyrm",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [],
+   "implied_tags": [
+    "dragon",
+    "fictional+species"
+   ],
+   "short_description": null,
+   "spoiler_image_uri": null
+  },
+  {
+   "id": 225703,
+   "name": "wyngro",
+   "description": "",
+   "category": "species",
+   "aliases": [],
+   "namespace": null,
+   "slug": "wyngro",
+   "images": 23,
+   "name_in_namespace": "wyngro",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [],
+   "implied_tags": [
+    "fictional+species"
+   ],
+   "short_description": null,
+   "spoiler_image_uri": null
+  },
+  {
+   "id": 225823,
+   "name": "wyngling",
+   "description": "",
+   "category": null,
+   "aliases": [],
+   "namespace": null,
+   "slug": "wyngling",
+   "images": 22,
+   "name_in_namespace": "wyngling",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [],
+   "implied_tags": [],
+   "short_description": "",
+   "spoiler_image_uri": null
+  },
+  {
+   "id": 302567,
+   "name": "wyvern (dragonadopters)",
+   "description": "",
+   "category": null,
+   "aliases": [],
+   "namespace": null,
+   "slug": "wyvern+(dragonadopters)",
+   "images": 10,
+   "name_in_namespace": "wyvern (dragonadopters)",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [],
+   "implied_tags": [],
+   "short_description": "",
+   "spoiler_image_uri": null
+  },
+  {
+   "id": 76126,
+   "name": "wynaut",
+   "description": "",
+   "category": "species",
+   "aliases": [],
+   "namespace": null,
+   "slug": "wynaut",
+   "images": 7,
+   "name_in_namespace": "wynaut",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [],
+   "implied_tags": [
+    "pok%C3%A9mon",
+    "nintendo",
+    "fictional+species"
+   ],
+   "short_description": null,
+   "spoiler_image_uri": null
+  },
+  {
+   "id": 9847,
+   "name": "wyevern",
+   "description": "",
+   "category": null,
+   "aliases": [],
+   "namespace": null,
+   "slug": "wyevern",
+   "images": 6,
+   "name_in_namespace": "wyevern",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [],
+   "implied_tags": [],
+   "short_description": "",
+   "spoiler_image_uri": null
+  },
+  {
+   "id": 203419,
+   "name": "wyoming",
+   "description": "",
+   "category": null,
+   "aliases": [],
+   "namespace": null,
+   "slug": "wyoming",
+   "images": 6,
+   "name_in_namespace": "wyoming",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [],
+   "implied_tags": [],
+   "short_description": "",
+   "spoiler_image_uri": null
+  },
+  {
+   "id": 220107,
+   "name": "wyrdeer",
+   "description": "",
+   "category": null,
+   "aliases": [],
+   "namespace": null,
+   "slug": "wyrdeer",
+   "images": 6,
+   "name_in_namespace": "wyrdeer",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [],
+   "implied_tags": [],
+   "short_description": "",
+   "spoiler_image_uri": null
+  },
+  {
+   "id": 7140,
+   "name": "wyvern snake (monster hunter)",
+   "description": "",
+   "category": "species",
+   "aliases": [],
+   "namespace": null,
+   "slug": "wyvern+snake+%28monster+hunter%29",
+   "images": 3,
+   "name_in_namespace": "wyvern snake (monster hunter)",
+   "dnp_entries": [],
+   "aliased_tag": null,
+   "implied_by_tags": [
+    "tidal+najarala",
+    "najarala"
+   ],
+   "implied_tags": [
+    "reptile",
+    "monster+hunter",
+    "fictional+species"
+   ],
+   "short_description": null,
+   "spoiler_image_uri": null
+  }
+ ]
+}
