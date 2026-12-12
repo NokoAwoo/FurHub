@@ -1,15 +1,13 @@
 #################
 # FurHub .gitignore
-# 作用：告诉 Git「哪些文件不要上传」。上传前务必保留本文件。
 #################
 
 # ---------- Gradle ----------
 .gradle/
 build/
-# 例外：Gradle Wrapper 的 jar 必须提交，否则别人 clone 后无法构建
 !gradle/wrapper/gradle-wrapper.jar
 
-# ---------- 本机构建配置（含 SDK 路径 / 密码，绝对不能上传） ----------
+# ---------- 本机构建配置 ----------
 local.properties
 local.properties.*
 keystore.properties
@@ -29,7 +27,6 @@ build/out/
 *.dex
 *.class
 *.jar
-# 例外：wrapper jar（上面已放行，这里再兜底一次）
 !gradle/wrapper/gradle-wrapper.jar
 !gradle-wrapper.jar
 
@@ -61,7 +58,7 @@ captures/
 Thumbs.db
 desktop.ini
 
-# ---------- 密钥 / 凭证（以防手滑） ----------
+# ---------- 密钥 / 凭证 ----------
 .env
 .env.*
 !.env.example
@@ -69,7 +66,6 @@ secrets.*
 credentials.*
 
 # ---------- 本地私有内容 ----------
-# 你本地的截图、抓包、私人笔记可以放这里，不会被上传
 /private/
 /scratch/
 /screenshots-local/
