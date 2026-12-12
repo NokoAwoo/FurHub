@@ -2,20 +2,6 @@
 
 本项目的所有重要变更都记录在此。
 
-格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
-
-> 说明：本文件由项目内原有的交付说明整理而来，已移除其中的本机构建路径、设备与网络环境信息。
-
-## [未发布 / Unreleased]
-
-### 变更
-- 开源发布准备：移除第三方代码（FAKit 参考源码）、移除从站点下载的受版权保护的小说 PDF 样例、清理测试快照中的第三方个人信息与签名 token。
-- 移除开发环境相关的本机路径与网络信息，改为通用写法。
-- 新增 `LICENSE`（GPL-3.0）、`.gitignore`、本 `CHANGELOG.md`。
-- 为全部源文件添加 SPDX 版权与许可证声明。
-- `README.md` 重写：补充英文简介、环境要求、站点来源表、许可证与依赖兼容性说明、免责声明。
-- `gradle.properties` 移出仅适用于个别构建环境的 `android.aapt2FromMavenOverride`；`scripts/env.sh` 改为自动探测 SDK/JDK，并支持 `scripts/env.local.sh` 本机覆盖。
-
 ## [3.2.3] — 当前版本
 
 `app2`（FurHub Native，`com.furhub.app`）`versionName = 3.2.3`、`versionCode = 41`；
